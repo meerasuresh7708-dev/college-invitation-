@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Crestoria 2027 – Aurora Crest College of Arts and Science Fest</title>
+<meta name="claude:search" content="Slide-style website for Crestoria 2027, the Aurora Crest College of Arts and Science fest, with a chief guests slide, event cards, rules pop-ups, schedule, venue, registration form and contacts.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6fc;--fg:#17153b;--card:#fff;--line:#d5d9ee;--acc:#5b2be0;--on:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#110f2b;--fg:#eef0ff;--card:#1b1940;--line:#34316a;--acc:#5eead4;--on:#110f2b;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#110f2b;--fg:#eef0ff;--card:#1b1940;--line:#34316a;--acc:#5eead4;--on:#110f2b;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 60px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 'Bricolage Grotesque',sans-serif}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:18px;overflow-x:auto;white-space:nowrap;padding:12px 16px;background:var(--card);border-bottom:1px solid var(--line)}
+a{color:inherit;text-decoration:none}nav a:hover{color:var(--acc)}
+header{color:#fff;padding:72px 20px;background:linear-gradient(160deg,transparent 35%,#14b8a688 55%,transparent 70%),linear-gradient(200deg,transparent 20%,#a855f7aa 45%,transparent 68%),#17153b}
+header div,section{max-width:960px;margin:auto}
+h1{font-size:clamp(2.6rem,9vw,5.5rem);line-height:1;margin:0 0 16px;font-weight:800}
+section{padding:40px 20px}h2{font-size:2rem;margin:0 0 16px}
+.btn{display:inline-block;background:var(--acc);color:var(--on);border:0;border-radius:8px;padding:10px 20px;font:600 1rem inherit;font-family:inherit;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.ev{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;padding:0 0 14px;color:inherit;font:inherit;cursor:pointer;text-align:center}
+.ev:hover{border-color:var(--acc)}.ev img{width:100%;display:block;aspect-ratio:16/10;object-fit:cover}.ev b{display:block;margin-top:10px;font-size:1.15rem}
+table{width:100%;border-collapse:collapse}td{padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+input,select{width:100%;padding:10px;margin:4px 0 12px;background:var(--card);color:inherit;border:1px solid var(--line);border-radius:8px;font:inherit}
+fieldset{border:1px solid var(--line);border-radius:8px;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:6px 18px}fieldset input{width:auto;margin:0 4px 0 0}
+dialog{background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:14px;max-width:440px;width:92%}dialog::backdrop{background:#000a}
+footer{text-align:center;padding:24px;border-top:1px solid var(--line)}
+html{scroll-snap-type:y proximity}.slide{min-height:calc(100vh - 130px);display:flex;flex-direction:column;justify-content:center;scroll-snap-align:start}header.slide>div{width:100%}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.guests{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;text-align:center}.guests div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px 12px}.guests span{font-size:3.5rem;display:block}
+.ctl{position:sticky;bottom:0;z-index:4;display:flex;justify-content:center;align-items:center;gap:16px;padding:10px 10px calc(10px + env(safe-area-inset-bottom,0px));background:var(--card);border-top:1px solid var(--line)}.ctl button:disabled{opacity:.4;cursor:default}
+</style>
+</head>
+<body>
+<nav><a href="#home">Home</a><a href="#about">About</a><a href="#guests">Chief Guests</a><a href="#events">Highlights</a><a href="#schedule">Schedule</a><a href="#rules">Rules</a><a href="#venue">Venue</a><a href="#register">Register</a><a href="#contact">Contact</a></nav>
+<header id="home" class="slide on"><div><h1>CRESTORIA 2027</h1><p><b>Aurora Crest College of Arts and Science Fest</b></p><p>Ten competitions, one day. Events start at 9:30 AM.<br>Date: 20 February 2027</p><a class="btn" href="#register">Register for ₹150</a></div></header>
+<section class="slide" id="about"><h2>About the event</h2><p>Aurora Crest College of Arts and Science invites students to a day of technical, cultural and creative competitions. Every participant receives a certificate, refreshments and lunch.</p><div class="guests"><div><span>💻</span><b>Technical</b></div><div><span>🎭</span><b>Cultural</b></div><div><span>🎨</span><b>Creative</b></div></div><svg viewBox="0 0 600 240" role="img" aria-label="Illustration of a festival stage" style="width:100%;display:block;margin-top:16px;border-radius:12px"><rect width="600" height="240" fill="#17153b"/><path d="M90 0 20 200H210Z" fill="#a855f766"/><path d="M510 0 390 200H580Z" fill="#14b8a666"/><path d="M300 0 220 200H380Z" fill="#fbbf2455"/><rect y="200" width="600" height="40" fill="#5b2be0"/><g font-size="56" text-anchor="middle"><text x="150" y="190">💃</text><text x="300" y="190">🎤</text><text x="450" y="190">🕺</text></g><text x="300" y="60" text-anchor="middle" font-size="34" font-weight="800" fill="#fff">CRESTORIA 2027</text></svg></section>
+<section class="slide" id="guests"><h2>Our chief guests</h2><div class="guests">
+<div><span>🏛️</span><b>Founder</b><br>Dr. R. Venkatesan</div>
+<div><span>🎖️</span><b>Chairman</b><br>Mr. K. Aravind</div>
+<div><span>🎓</span><b>Principal</b><br>Dr. S. Kavitha</div></div></section>
+<section class="slide" id="events"><h2>Event highlights</h2><p><b>Cash prizes in every event:</b> 1st ₹1000, 2nd ₹500, 3rd ₹100. Select an event to see its rules.</p><div class="grid" id="grid"></div></section>
+<section class="slide" id="schedule"><h2>Event schedule</h2><p>Tentative timings.</p><table>
+<tr><td>Until 9:30 AM</td><td>Spot registration</td></tr>
+<tr><td>9:30 AM</td><td>Debugging, Quiz, Paper presentation, Mehendi</td></tr>
+<tr><td>11:00 AM</td><td>Web design, Photography, Short film, Solo song</td></tr>
+<tr><td>12:45 PM</td><td>Lunch</td></tr>
+<tr><td>1:45 PM</td><td>Solo dance, Group dance</td></tr>
+<tr><td>3:30 PM</td><td>Prizes and certificates</td></tr></table></section>
+<section class="slide" id="rules"><h2>Rules and regulations</h2><ul>
+<li>Each department can send up to 12 members.</li><li>The fee is ₹150 per person, for up to 2 competitions.</li><li>Group participants must each register individually.</li><li>Spot registration closes at 9:30 AM.</li><li>Carry your college ID card. Judges’ decisions are final.</li><li>Check the schedule so your two events don’t clash.</li></ul></section>
+<section class="slide" id="venue"><h2>Venue and location</h2><address>Aurora Crest College of Arts and Science,<br>No. 24, Emerald Avenue,<br>Silver Lake Road,<br>Coimbatore – 641045,<br>Tamil Nadu, India.</address></section>
+<section class="slide" id="register"><h2>Registration / RSVP</h2><form id="form">
+<label>Name<input required name="n"></label><label>Department<input required></label><label>College<input required></label><label>Mobile number<input required type="tel" pattern="[0-9]{10}" title="10 digits"></label>
+<fieldset id="picks"><legend>Choose 1 or 2 competitions</legend></fieldset>
+<button class="btn">Check my registration</button><p id="msg" role="status"></p></form></section>
+<section class="slide" id="contact"><h2>Contact us</h2><p><b>Event Coordinator</b><br>Mr. R. Prakash<br><a href="tel:+919000012345">+91 90000 12345</a></p><p><b>Staff Coordinator</b><br>Ms. M. Divya<br><a href="tel:+919000012346">+91 90000 12346</a></p></section>
+<div class="ctl"><button class="btn" id="prev">↑ Up</button><span id="num"></span><button class="btn" id="next">Down ↓</button></div>
+<footer>© 2027 Aurora Crest College of Arts and Science</footer>
+<dialog id="dlg"><h2 id="t"></h2><ul id="r"></ul><form method="dialog"><button class="btn">Close</button> <a class="btn" href="#register" onclick="dlg.close()">Register</a></form></dialog>
+<script>
+// name, emoji, colour, rules. To use a real photo, add its path as a 5th item.
+const E=[
+['Debugging','🐞','#2563eb',['Individual event','Fix the given C, Python or Java programs','30 minutes; no phones or internet']],
+['Quiz','❓','#d97706',['Individual entry','Written round, then stage final','No phones']],
+['Short film','🎬','#be123c',['Up to 10 minutes','Original work only','Submit on a pen drive before 9:30 AM']],
+['Solo song','🎤','#7c3aed',['3 to 4 minutes','Karaoke track on pen drive','No offensive lyrics']],
+['Solo dance','💃','#db2777',['3 to 4 minutes','Bring your track on a pen drive','Decent costumes only']],
+['Group dance','👯','#0f766e',['4 members per team','4 to 6 minutes','Each member registers separately']],
+['Mehendi','🌿','#4d7c0f',['Individual event, 45 minutes','Bring your own cones and model','No stencils']],
+['Web design','💻','#0369a1',['90 minutes, topic given on the spot','Use HTML, CSS and JavaScript','No ready-made templates']],
+['Paper presentation','📄','#475569',['7 minutes plus 3 minutes of questions','Submit slides before 9:30 AM','Original work only']],
+['Photography','📷','#9a3412',['Theme announced on the day','Shot on campus that day','No heavy editing; 2 photos each']]];
+E.forEach(([n,e,c,r,photo])=>{
+const art=photo||'data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200"><rect width="320" height="200" fill="${c}"/><circle cx="160" cy="100" r="72" fill="#fff3"/><text x="160" y="128" font-size="80" text-anchor="middle">${e}</text></svg>`);
+const b=document.createElement('button');b.className='ev';b.innerHTML=`<img src="${art}" alt="${n}"><b>${n}</b>View rules`;
+b.onclick=()=>{t.textContent=n;document.getElementById('r').innerHTML=r.map(x=>`<li>${x}</li>`).join('');dlg.showModal()};
+grid.append(b);picks.insertAdjacentHTML('beforeend',`<label><input type="checkbox" value="${n}">${n}</label>`)});
+picks.onchange=()=>{const all=[...picks.querySelectorAll('input')],full=all.filter(x=>x.checked).length>=2;all.forEach(x=>x.disabled=full&&!x.checked)};
+form.onsubmit=ev=>{ev.preventDefault();const s=[...picks.querySelectorAll(':checked')].map(x=>x.value);
+msg.textContent=s.length?`Details look complete for ${s.join(' and ')}. This demo does not send them, so please register and pay ₹150 at the registration desk.`:'Choose at least one competition.'};
+const S=[...document.querySelectorAll('.slide')];let cur=0;
+function show(){cur=0;S.forEach((x,i)=>{if(x.getBoundingClientRect().top<=innerHeight/2)cur=i});
+num.textContent=`${cur+1} / ${S.length}`;prev.disabled=!cur;next.disabled=cur===S.length-1}
+const go=d=>{const x=S[cur+d];if(x)x.scrollIntoView()};
+prev.onclick=()=>go(-1);next.onclick=()=>go(1);
+addEventListener('scroll',show,{passive:true});addEventListener('resize',show);show();
+</script>
+</body>
+</html>
